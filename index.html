@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Feedback da Loja</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+    
+
+<img src="logo.jpeg" class="logo">
+
+<h1>⭐ Avalie nosso atendimento</h1>
+
+<form id="feedbackForm">
+
+<label>Quem te atendeu?</label>
+<select id="atendente" required>
+<option value="">Selecione</option>
+<option>Jessica</option>
+<option>Milena</option>
+<option>Carlos</option>
+<option>Emily</option>
+</select>
+
+<label>Nota do atendimento</label>
+
+<div class="stars">
+<span data-value="1">⭐</span>
+<span data-value="2">⭐</span>
+<span data-value="3">⭐</span>
+<span data-value="4">⭐</span>
+<span data-value="5">⭐</span>
+</div>
+
+<input type="hidden" id="nota">
+
+<label>Comentário (opcional)</label>
+<textarea id="comentario" placeholder="Conte como foi seu atendimento"></textarea>
+
+<button type="submit">Enviar avaliação</button>
+
+</form>
+
+<p id="mensagem"></p>
+
+</div>
+<script src="script.js"></script>
+
+</body>
+</html>
